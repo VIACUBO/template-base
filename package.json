@@ -1,0 +1,19 @@
+﻿{
+  "name": "@viacubo/template-base",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Template base oficial da VIACUBO para projetos TypeScript",
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "lint": "prettier --check .",
+    "format": "prettier --write .",
+    "test": "node --experimental-strip-types --test src/**/*.test.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "prettier": "^3.4.2",
+    "typescript": "^5.7.2"
+  }
+}
