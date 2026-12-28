@@ -17,7 +17,7 @@ Official **VIACUBO** starter template for incubated TypeScript projects, pre-con
   - `pre-commit`: blocks direct commits on `main`, validates branch naming (`type/KEY-00-slug`), verifies SSH commit signing (`Verified`), and runs `lint-staged`
   - `commit-msg`: enforces English _Conventional Commits_ via `commitlint`
   - `pre-push`: runs `typecheck`, `test`, and `build`
-- **CI & Security (`.github/workflows/ci.yml`):** validates PR title/branch, scans for secrets with **Gitleaks**, and runs Prettier, ESLint, Typecheck, Vitest Coverage, and Build alongside GitHub **CodeQL** & **Dependabot**
+- **CI & Security (`.github/workflows/ci.yml`):** validates PR title/branch, audits dependencies (`npm audit`), and runs Prettier, ESLint, Typecheck, Vitest Coverage, and Build alongside GitHub **Secret Push Protection**, **CodeQL** & **Dependabot**
 - **Agentic AI & Governance:** [`AGENTS.md`](./AGENTS.md), [`docs/adr/0000-template.md`](./docs/adr/0000-template.md), [`.github/CODEOWNERS`](./.github/CODEOWNERS) (supporting Tech Lead role rotation), and [Proprietary View-Only License](./LICENSE)
 
 ### 🚀 Quick Start
@@ -47,7 +47,7 @@ Template oficial da **VIACUBO** para criação padronizada de projetos incubados
   - `pre-commit`: bloqueia commit direto na `main`, valida o padrão da branch (`tipo/CHAVE-00-slug`), exige assinatura criptográfica SSH (`Verified`) e executa `lint-staged`
   - `commit-msg`: valida _Conventional Commits_ em inglês via `commitlint`
   - `pre-push`: executa `typecheck`, `test` e `build` antes do envio
-- **CI e DevSecOps (`.github/workflows/ci.yml`):** valida título do PR e branch, varre segredos com **Gitleaks** e executa Prettier, ESLint, Typecheck, Vitest Coverage e Build em conjunto com **CodeQL** e **Dependabot**
+- **CI e DevSecOps (`.github/workflows/ci.yml`):** valida título do PR e branch, audita vulnerabilidades (`npm audit`) e executa Prettier, ESLint, Typecheck, Vitest Coverage e Build em conjunto com **Secret Push Protection**, **CodeQL** e **Dependabot**
 - **Governança de IA, ADRs e Rodízio de Tech Lead:** [`AGENTS.md`](./AGENTS.md), [`docs/adr/0000-template.md`](./docs/adr/0000-template.md), [`.github/CODEOWNERS`](./.github/CODEOWNERS) e [Licença Proprietária View-Only](./LICENSE)
 
 Consulte o [`CONTRIBUTING.md`](https://github.com/VIACUBO/.github/blob/main/CONTRIBUTING.md) oficial da organização para o guia completo de fluxo Git, configuração de assinatura SSH e política de uso criterioso de IA.
