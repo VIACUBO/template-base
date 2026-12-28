@@ -1,28 +1,53 @@
-﻿# Template Base — VIACUBO
+# `VIACUBO/template-base` — Official TypeScript Project Template
 
-Repositório template oficial da **VIACUBO** para iniciar novos projetos TypeScript com padrões de engenharia, governança de IA, decisões arquiteturais (ADRs) e integração contínua configurados desde o primeiro commit.
+[English](#-english) • [Português](#-português)
 
-## 📦 O que já vem configurado
+---
 
-- **TypeScript estrito** (`strict`, `noUncheckedIndexedAccess`, `exactOptionalPropertyTypes`)
-- **Padronização de código:** `.editorconfig` + Prettier (`npm run lint` / `npm run format`)
-- **Testes automatizados nativos:** Node.js Test Runner (`npm test`)
-- **Pipeline de CI (`.github/workflows/ci.yml`):** roda `lint` → `typecheck` → `test` → `build` em todo Pull Request e push na `main`
-- **Governança de Agentes de IA:** [`AGENTS.md`](./AGENTS.md)
-- **Registro de Decisões Arquiteturais:** [`docs/adr/0000-template.md`](./docs/adr/0000-template.md)
-- **Revisão da Squad:** [`.github/CODEOWNERS`](./.github/CODEOWNERS) + herança automática dos templates de PR/Issue e `CONTRIBUTING.md` de `VIACUBO/.github`
+## 🌐 English
 
-## 🚀 Como rodar localmente (< 5 minutos)
+Official **VIACUBO** starter template for incubated TypeScript projects, pre-configured with strict software engineering quality gates, local Git hooks, continuous integration, Architecture Decision Records (ADRs), and Agentic AI governance from commit zero.
+
+### 📦 Built-in Engineering Stack
+
+- **Strict TypeScript:** `ES2023`, `NodeNext`, `strict`, `noUncheckedIndexedAccess`, `exactOptionalPropertyTypes`
+- **Formatting & Linting:** `.editorconfig` + `.gitattributes` (LF) + **Prettier** + **ESLint v9** (`typescript-eslint` strict)
+- **Automated Testing & Coverage:** **Vitest** + `@vitest/coverage-v8` (`>= 80%` threshold)
+- **Collaborative Git Guardrails (`Husky v9`):**
+  - `pre-commit`: blocks direct commits on `main`, validates branch naming (`type/KEY-00-slug`), verifies SSH commit signing (`Verified`), and runs `lint-staged`
+  - `commit-msg`: enforces English _Conventional Commits_ via `commitlint`
+  - `pre-push`: runs `typecheck`, `test`, and `build`
+- **CI & Security (`.github/workflows/ci.yml`):** validates PR title/branch, scans for secrets with **Gitleaks**, and runs Prettier, ESLint, Typecheck, Vitest Coverage, and Build alongside GitHub **CodeQL** & **Dependabot**
+- **Agentic AI & Governance:** [`AGENTS.md`](./AGENTS.md), [`docs/adr/0000-template.md`](./docs/adr/0000-template.md), [`.github/CODEOWNERS`](./.github/CODEOWNERS) (supporting Tech Lead role rotation), and [Proprietary View-Only License](./LICENSE)
+
+### 🚀 Quick Start
 
 ```bash
 cp .env.example .env
 npm install
+npm run format:check
 npm run lint
 npm run typecheck
-npm test
+npm run test:coverage
 npm run build
 ```
 
-## 👥 Contribuidores (Squad VIACUBO)
+---
 
-Consulte o [`CONTRIBUTING.md`](https://github.com/VIACUBO/.github/blob/main/CONTRIBUTING.md) para o fluxo Git (`tipo/CHAVE-00-descricao`), Conventional Commits e Política de Uso de IA.
+## 🇧🇷 Português
+
+Template oficial da **VIACUBO** para criação padronizada de projetos incubados em TypeScript, já equipado com portões automáticos de qualidade, Git Hooks colaborativos, CI/CD, registro de decisões arquiteturais (ADRs) e governança de desenvolvimento agêntico.
+
+### 📦 O que já vem configurado
+
+- **TypeScript Estrito:** `ES2023`, `NodeNext`, `strict`, `noUncheckedIndexedAccess`, `exactOptionalPropertyTypes`
+- **Padronização e Análise Estática:** `.editorconfig` + `.gitattributes` (LF) + **Prettier** + **ESLint v9** (`typescript-eslint` estrito)
+- **Testes e Cobertura:** **Vitest** + `@vitest/coverage-v8` (meta mínima `>= 80%`)
+- **Travas Locais de Qualidade Colaborativa (`Husky v9`):**
+  - `pre-commit`: bloqueia commit direto na `main`, valida o padrão da branch (`tipo/CHAVE-00-slug`), exige assinatura criptográfica SSH (`Verified`) e executa `lint-staged`
+  - `commit-msg`: valida _Conventional Commits_ em inglês via `commitlint`
+  - `pre-push`: executa `typecheck`, `test` e `build` antes do envio
+- **CI e DevSecOps (`.github/workflows/ci.yml`):** valida título do PR e branch, varre segredos com **Gitleaks** e executa Prettier, ESLint, Typecheck, Vitest Coverage e Build em conjunto com **CodeQL** e **Dependabot**
+- **Governança de IA, ADRs e Rodízio de Tech Lead:** [`AGENTS.md`](./AGENTS.md), [`docs/adr/0000-template.md`](./docs/adr/0000-template.md), [`.github/CODEOWNERS`](./.github/CODEOWNERS) e [Licença Proprietária View-Only](./LICENSE)
+
+Consulte o [`CONTRIBUTING.md`](https://github.com/VIACUBO/.github/blob/main/CONTRIBUTING.md) oficial da organização para o guia completo de fluxo Git, configuração de assinatura SSH e política de uso criterioso de IA.

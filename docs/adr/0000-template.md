@@ -1,24 +1,24 @@
-﻿# ADR-0000: Título curto da decisão arquitetural
+# ADR-0000: Título curto da decisão arquitetural
 
 - **Status:** Proposto | Aceito | Substituído por ADR-XXXX
 - **Data:** AAAA-MM-DD
-- **Autores / Decisores:** @membro1, @membro2 (Tech Lead / Squad VIACUBO)
-- **Card Jira:** `[XXX-00]`
+- **Autores / Decisores:** @autor, @tech-lead-do-ciclo, @VIACUBO/ceos
+- **Card Jira:** `[VIA-00]`
 
 ## Contexto e Problema
 
-Descreva o problema técnico ou de negócio, as restrições (custo zero, stack, tempo, segurança/LGPD) e por que uma decisão precisa ser registrada.
+Descreva de forma clara e analítica o problema técnico ou de produto, as restrições vigentes (custo zero, stack, manutenibilidade no rodízio de papéis, segurança/LGPD) e por que esta decisão precisa ser formalizada.
 
 ## Opções Consideradas
 
-1. **Opção A:** prós e contras
-2. **Opção B:** prós e contras
+1. **Opção A:** descrição, vantagens e desvantagens.
+2. **Opção B:** descrição, vantagens e desvantagens.
 
 ## Decisão
 
-Escolhemos a **Opção X** porque...
+Escolhemos a **Opção X** pelos seguintes motivos técnicos e operacionais...
 
 ## Consequências
 
-- **Positivas:** o que ganhamos.
-- **Negativas / Trade-offs:** o que aceitamos em troca e como mitigar.
+- **Positivas:** ganhos concretos para o projeto e para a equipe.
+- **Negativas / Trade-offs:** limitações aceitas conscientemente e plano de mitigação.

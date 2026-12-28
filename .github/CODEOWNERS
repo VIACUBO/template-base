@@ -1,2 +1,6 @@
-﻿# CODEOWNERS padrão da VIACUBO
-* @VIACUBO/squad
+# VIACUBO Code Ownership & Tech Lead Role Rotation
+# - On template-base, @VIACUBO/ceos are the guardians.
+# - On incubated projects, include the cycle's rotating Tech Lead alongside @VIACUBO/ceos
+#   so either the project's Tech Lead or a CEO can approve Pull Requests:
+#   * @tech-lead-username @VIACUBO/ceos
+* @VIACUBO/ceos
